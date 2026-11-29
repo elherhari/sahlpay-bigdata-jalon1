@@ -1,0 +1,16 @@
+﻿# Donnees de test generees
+transactions_history.jsonl
+merchants.json
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+
+# Environnements et secrets
+.env
+.env.*
+!.env.example
+
+# Fichiers temporaires
+.ipynb_checkpoints/
+*.log
