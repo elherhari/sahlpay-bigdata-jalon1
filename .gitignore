@@ -14,3 +14,6 @@ __pycache__/
 # Fichiers temporaires
 .ipynb_checkpoints/
 *.log
+
+# Dossiers temporaires des tests watermark
+sahlpay_wm_*/

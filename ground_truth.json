@@ -1,0 +1,11 @@
+{
+ "shared_device": [
+  "D-FRAUD-001"
+ ],
+ "circular_transfer": [
+  "W-CYC-A>W-CYC-B>W-CYC-C"
+ ],
+ "collector_account": [
+  "W-COLL-001"
+ ]
+}
