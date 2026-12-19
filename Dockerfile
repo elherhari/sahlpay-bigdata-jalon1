@@ -7,7 +7,7 @@ RUN python3 -m pip install --no-cache-dir \
     jupyterlab==4.2.5 \
     pyspark==3.5.3 \
     kafka-python==2.0.2 \
-    faker \
+    faker==35.2.2 \
     graphframes==0.6 \
     networkx==3.1 \
     matplotlib==3.7.5 \

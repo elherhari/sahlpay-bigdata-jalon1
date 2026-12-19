@@ -17,3 +17,8 @@ __pycache__/
 
 # Dossiers temporaires des tests watermark
 sahlpay_wm_*/
+
+# Fichiers temporaires Spark
+spark-warehouse/
+metastore_db/
+derby.log
